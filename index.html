@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>方寸之间 — 传统文化排盘与典籍查阅工具</title>
+  <style>
+    :root {
+      --bg: #FAF9F5;
+      --card: #FFFFFF;
+      --border: #E5DFD3;
+      --divider: #EFECE4;
+      --ink: #27313A;
+      --muted: #6C737A;
+      --soft: #9A9183;
+      --cinnabar: #A84237;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: var(--cinnabar);
+      color: #fff;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      box-shadow: 0 6px 18px rgba(168, 66, 55, 0.18);
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+    .tagline {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+    .nav-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: var(--ink);
+      border-bottom: 1px solid var(--divider);
+      transition: background 0.15s ease;
+    }
+    .nav-item:last-child { border-bottom: none; }
+    .nav-item:hover { background: #F8F6F1; }
+    .nav-title { font-size: 16px; font-weight: 500; }
+    .nav-desc { font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .arrow { color: var(--soft); font-size: 16px; margin-left: 12px; }
+    .statement {
+      padding: 18px 20px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--soft);
+    }
+    a.email { color: var(--cinnabar); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="seal">方寸</div>
+      <h1>方寸之间</h1>
+      <p class="tagline">中国传统文化排盘与典籍查阅工具 · 我不预测，我只解释</p>
+    </header>
+
+    <section class="card" aria-label="文档导航">
+      <a class="nav-item" href="./privacy.html">
+        <div>
+          <div class="nav-title">隐私政策</div>
+          <div class="nav-desc">本地优先存储、零广告追踪与系统权限说明</div>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+      <a class="nav-item" href="./agreement.html">
+        <div>
+          <div class="nav-title">用户许可协议</div>
+          <div class="nav-desc">软件定位、合规使用须知、知识产权与免责声明</div>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+      <a class="nav-item" href="./support.html">
+        <div>
+          <div class="nav-title">技术支持与帮助</div>
+          <div class="nav-desc">常见问题解答与联系反馈方式</div>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+    </section>
+
+    <section class="card">
+      <div class="statement">
+        本应用依据中国传统历法与公开易学典籍规则提供离线排盘与术语查阅功能，仅供传统文化研习、自我觉察与日常参考，不提供预测服务，不构成医疗、法律、投资或人生决策依据。
+      </div>
+    </section>
+
+    <footer>
+      <div>联系邮箱：<a class="email" href="mailto:fangcunapp@foxmail.com">fangcunapp@foxmail.com</a></div>
+      <div style="margin-top: 6px;">© 2026 方寸之间</div>
+    </footer>
+  </main>
+</body>
+</html>

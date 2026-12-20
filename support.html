@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持与帮助 — 方寸之间</title>
+  <style>
+    :root {
+      --bg: #FAF9F5;
+      --card: #FFFFFF;
+      --border: #E5DFD3;
+      --divider: #EFECE4;
+      --ink: #27313A;
+      --body: #4A535C;
+      --soft: #9A9183;
+      --cinnabar: #A84237;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 36px 20px 64px; }
+    .back { display: inline-block; margin-bottom: 18px; font-size: 13.5px; color: var(--cinnabar); text-decoration: none; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 24px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; font-weight: 600; }
+    .lead { margin: 0; font-size: 14.5px; color: var(--body); }
+    h2 { margin: 0 0 14px; font-size: 17px; font-weight: 600; }
+    .faq-item { padding: 14px 0; border-top: 1px solid var(--divider); }
+    .faq-item:first-of-type { border-top: none; padding-top: 0; }
+    .q { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+    .a { font-size: 14.5px; color: var(--body); margin: 0; }
+    .contact-box {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: #F6F4EE;
+      border: 1px solid var(--border);
+      font-size: 14.5px;
+    }
+    a { color: var(--cinnabar); text-decoration: none; }
+    footer { text-align: center; margin-top: 28px; font-size: 12px; color: var(--soft); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./index.html">← 返回方寸之间</a>
+
+    <section class="card">
+      <h1>技术支持与反馈</h1>
+      <p class="lead">感谢使用「方寸之间」。如果您在使用过程中遇到排盘历法疑问、功能异常或产品建议，欢迎随时发邮件与我们联系。</p>
+      <div class="contact-box">
+        支持邮箱：<a href="mailto:fangcunapp@foxmail.com">fangcunapp@foxmail.com</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>常见问题</h2>
+
+      <div class="faq-item">
+        <div class="q">1. 我的命主档案会上传到云端吗？</div>
+        <p class="a">不会。「方寸之间」采用本地优先设计，所有命主档案与排盘记录均仅保存在您的 iPhone 本地，不会上传至任何服务器。</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q">2. 为什么缺少出生时辰无法排盘？</div>
+        <p class="a">传统紫微斗数与四柱排盘均依赖明确的出生时辰。为确保排盘严谨，应用绝不会自动替您默认中午或午夜时刻；补充完整出生时间后即可正常排盘。</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q">3. 出生地点与真太阳时如何设置？</div>
+        <p class="a">在新建或编辑命主档案时，可从离线省市列表选择出生地，或点击列表顶部的「手动填坐标」输入海外经纬度与 IANA 时区。开启真太阳时后，应用会自动结合出生地经度与历法均时差进行换算。</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q">4. 如何彻底删除已保存的命主档案？</div>
+        <p class="a">进入对应命主的档案详情页，点击删除并二次确认即可彻底清除该命主及其关联记录。</p>
+      </div>
+    </section>
+
+    <footer>
+      <a href="./privacy.html">隐私政策</a> · <a href="./agreement.html">用户许可协议</a>
+      <div style="margin-top: 8px;">© 2026 方寸之间</div>
+    </footer>
+  </main>
+</body>
+</html>
